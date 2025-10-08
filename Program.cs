@@ -34,12 +34,12 @@
                 // Ask the game logic whether the guess is correct.
                 if (game.CheckGuess(guess.Trim()))
                 {
-                    Console.WriteLine("\n🎉 Correct! Well done.");
+                    Console.WriteLine("\nCorrect! Well done.");
                     break; // exit the loop – the round is over.
                 }
                 else
                 {
-                    Console.WriteLine("❌ Wrong guess – try again.");
+                    Console.WriteLine("Wrong guess – try again.");
                 }
             }
 
