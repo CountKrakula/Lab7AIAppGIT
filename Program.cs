@@ -1,7 +1,7 @@
 ﻿namespace Lab7AIGeneratedApp
 {
     // --------------------------------------------------------------
-    // Entry point – only deals with user interaction.
+    // Entry pointt – only deals with user interaction.
     // --------------------------------------------------------------
     internal class Program
     {
